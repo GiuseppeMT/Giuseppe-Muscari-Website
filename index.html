@@ -4,255 +4,527 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Giuseppe Muscari Tomajoli — plant photophysiology, space biology, Arctic fieldwork and research tools.">
+<meta name="theme-color" content="#0b0f0d">
+<meta property="og:title" content="Giuseppe Muscari Tomajoli | Research Portfolio">
+<meta property="og:description" content="Plant photophysiology, space biology and Arctic fieldwork.">
+<meta property="og:image" content="assets/img/aurora-ridge-1600.webp">
 <title>Giuseppe Muscari Tomajoli | Research Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/aurora-ridge-1600.webp" imagesrcset="assets/img/aurora-ridge-800.webp 800w, assets/img/aurora-ridge-1600.webp 1600w, assets/img/aurora-ridge-2400.webp 2400w" imagesizes="100vw">
 <style>
-:root{color-scheme:dark;--bg:#101310;--paper:#e8e9de;--muted:#b5bbae;--line:#454c40;--accent:#d4ef86}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.65 system-ui,sans-serif}
-a{color:var(--accent);text-underline-offset:.28em}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
-nav,main,footer{width:min(1220px,calc(100% - 3rem));margin:auto}
-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.7rem 1.5rem;padding:1.1rem 0}
-nav a{color:var(--paper);text-decoration:none;font-size:.86rem;font-weight:600}nav a:hover{text-decoration:underline}
-.nav-links{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem}
-header{position:relative;isolation:isolate;min-height:clamp(510px,76svh,850px);display:grid;align-items:end;background:#252f29;overflow:hidden}
-.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;z-index:-2}
-header::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0c100e 2%,#0c100eaf 42%,#0c100e28 100%);z-index:-1}
-.hero-inner{width:min(1220px,calc(100% - 3rem));margin:0 auto;padding:3.8rem 0 2.8rem}
-.hero-inner p{max-width:56ch}.hero-inner a{display:inline-block;margin-top:.45rem;font-weight:650}
-h1,h2,h3{font-weight:640;line-height:.98;letter-spacing:-.055em;margin:0 0 .45em}
-h1{font-size:clamp(3rem,8vw,8rem);max-width:12ch}h2{font-size:clamp(2.5rem,5.5vw,5.6rem)}h3{font-size:clamp(1.5rem,3vw,2.5rem)}
-.eyebrow,.timeline-label,.contact-label,.photo-credit{color:var(--accent);font: .77rem/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em}
-.photo-credit{margin:2rem 0 0;color:var(--paper)}
-section{padding:clamp(3rem,8vw,7rem) 0;border-bottom:1px solid var(--line)}
-p{max-width:74ch}.section-subtitle,.muted,.timeline-meta,.tag-row{color:var(--muted)}
-.cards,.timeline,.contact-grid{border-top:1px solid var(--line)}
-.card,.timeline-item,.contact-card{padding:1.4rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
-.card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:.5rem 2rem;align-items:baseline}
-.card h3{grid-column:1;grid-row:2 / span 2}.card p:not(.eyebrow){grid-column:2;margin:0}.card .eyebrow{grid-column:1;margin:0}.card>p:last-child{margin-top:.6rem}.card-links{grid-column:2}
-.timeline{margin-bottom:2rem}.timeline-title{font-weight:700}.tag+.tag::before{content:" · "}
-.gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-#contact{border:0}.contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
-footer{padding:1.5rem 0;border-top:1px solid var(--line)}
-@media(max-width:640px){nav,main,footer,.hero-inner{width:calc(100% - 2rem)}.card,.contact-grid{display:block}.card h3,.card p:not(.eyebrow){margin:.55rem 0}.gallery-grid{gap:.35rem}}
+:root{
+  color-scheme:dark;
+  --bg:#0b0f0d;--surface:#111814;--surface-2:#16201a;
+  --paper:#ecebe3;--muted:#a7afa3;--line:#27312b;--line-strong:#3a463e;
+  --aurora:#a6ec84;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --wrap:min(1180px,calc(100% - 3rem));
+  --spectrum:linear-gradient(90deg,#6a2bd9 0%,#2f5bff 14%,#1fb4ff 28%,#2be38a 44%,#b9ec3c 58%,#ffd23f 70%,#ff8a2a 84%,#e8322b 100%);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:4.5rem}
+html:has(.lightbox[open]){overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--paper);font:400 1.0625rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;display:block}
+a{color:var(--aurora);text-decoration-thickness:1px;text-underline-offset:.28em;transition:color .2s}
+a:hover{color:var(--paper)}
+:focus-visible{outline:2px solid var(--aurora);outline-offset:4px;border-radius:2px}
+::selection{background:var(--aurora);color:var(--bg)}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:1rem;top:-4rem;z-index:100;background:var(--aurora);color:var(--bg);padding:.6rem 1rem;font-weight:600}
+.skip:focus{top:1rem}
 
-.mid-page{position:relative;isolation:isolate}
-.mid-page::before{content:"";position:absolute;inset:0;z-index:-1;margin-inline:calc((100% - 100vw)/2);background:radial-gradient(ellipse at 88% 15%,#23382b 0%,transparent 58%),#111812}
-#academic::before{background:linear-gradient(135deg,#1d2a22,#121713 65%)}
-.visual-break{margin:0 calc((100% - 100vw)/2);overflow:hidden}
-.research-break{height:clamp(110px,18vw,250px);background:linear-gradient(100deg,#101310 5%,#10131025 62%,#101310 100%),repeating-linear-gradient(112deg,transparent 0 18px,#c7ea8c22 19px 20px,transparent 21px 29px),radial-gradient(ellipse at 65% 100%,#526839,#1a2921 55%,#101310)}
-.field-break img{display:block;width:100%;height:clamp(210px,34vw,455px);object-fit:cover;object-position:center 44%;filter:brightness(.8)}
+/* type */
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(3.2rem,9vw,8.4rem);font-weight:300;font-variation-settings:"opsz" 144;letter-spacing:-.035em}
+h2{font-size:clamp(2.4rem,5.4vw,4.6rem);font-weight:300;font-variation-settings:"opsz" 120}
+h3{font-size:clamp(1.5rem,2.6vw,2.1rem);font-variation-settings:"opsz" 60}
+h1 em,h2 em{font-style:italic;color:var(--aurora)}
+p{margin:0 0 1rem;max-width:68ch;text-wrap:pretty}
+.label{font:500 .74rem/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--aurora)}
+.muted{color:var(--muted)}
+
+/* nav */
+.site-nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.site-nav.is-solid{background:rgb(11 15 13 / .84);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-color:var(--line)}
+.site-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;height:4rem}
+.brand{font:500 1.05rem/1 var(--serif);color:var(--paper);text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.nav-links{display:flex;gap:.25rem;margin:0;padding:0;list-style:none}
+.nav-links a{display:block;padding:.55rem .8rem;border-radius:999px;color:var(--paper);text-decoration:none;font-size:.88rem;font-weight:500;transition:background .2s,color .2s}
+.nav-links a:hover{background:rgb(236 235 227 / .08)}
+.nav-links a.is-active{color:var(--aurora)}
+.nav-toggle{display:none;min-height:2.6rem;padding:0 1.1rem;border:1px solid rgb(236 235 227 / .35);border-radius:999px;background:transparent;color:var(--paper);font:600 .88rem/1 var(--sans);cursor:pointer}
+
+/* hero */
+.hero{position:relative;isolation:isolate;min-height:100svh;display:grid;align-items:end;overflow:hidden;background:#0d1512}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 45%;z-index:-2;animation:hero-in 1.6s var(--ease) both}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--bg) 0%,rgb(11 15 13 / .78) 30%,rgb(11 15 13 / .2) 70%,rgb(11 15 13 / .45) 100%),linear-gradient(90deg,rgb(11 15 13 / .7) 0%,transparent 65%)}
+.hero-inner{padding:8rem 0 4.5rem}
+.hero .label{margin-bottom:1.6rem}
+.hero h1{max-width:11ch;margin-bottom:1.8rem}
+.hero .lead{font-size:clamp(1.1rem,1.6vw,1.3rem);line-height:1.6;max-width:44ch;color:#d9dbd1}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2.2rem}
+.btn{display:inline-flex;align-items:center;gap:.55rem;min-height:2.9rem;padding:0 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;transition:transform .2s var(--ease),background .2s,color .2s,border-color .2s}
+.btn-primary{background:var(--aurora);color:var(--bg)}
+.btn-primary:hover{background:var(--paper);color:var(--bg);transform:translateY(-1px)}
+.btn-ghost{border:1px solid rgb(236 235 227 / .35);color:var(--paper)}
+.btn-ghost:hover{border-color:var(--paper);color:var(--paper);transform:translateY(-1px)}
+.coords{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;margin-top:4.5rem;padding-top:1.1rem;border-top:1px solid rgb(236 235 227 / .18);font:400 .74rem/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+@keyframes hero-in{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+
+/* spectrum signature */
+.spectrum{height:1px;background:var(--spectrum);opacity:.75}
+.spectrum-scale{display:flex;justify-content:space-between;margin-top:.5rem;font:400 .66rem/1 var(--mono);color:var(--muted);letter-spacing:.08em}
+
+/* sections */
+section{padding:clamp(5rem,11vw,9rem) 0}
+.section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:1.5rem 4rem;align-items:end;margin-bottom:clamp(2.5rem,6vw,4.5rem)}
+.section-head .num{display:block;margin-bottom:1.2rem}
+.section-head p{color:var(--muted);margin:0}
+
+/* research */
+.entries{border-top:1px solid var(--line)}
+.entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:1rem 4rem;padding:clamp(1.8rem,4vw,2.8rem) 0;border-bottom:1px solid var(--line)}
+.entry .label{margin-bottom:.9rem}
+.entry h3{max-width:14ch}
+.entry-body p:last-child{margin-bottom:0}
+.entry-meta{margin-top:1.2rem;font-size:.92rem;color:var(--muted)}
+
+/* fieldwork */
+.field{background:var(--surface)}
+.field-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:3rem 5rem;align-items:center}
+.field-grid h2{margin:1.2rem 0 1.6rem}
+.field-figure{margin:0}
+.field-figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+figcaption{margin-top:.8rem;font:400 .72rem/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.band{margin:0;position:relative}
+.band img{width:100%;height:clamp(240px,38vw,520px);object-fit:cover;object-position:center 55%}
+.band figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:2.5rem 0 1rem;color:var(--paper);background:linear-gradient(0deg,rgb(11 15 13 / .8),transparent)}
+.link-arrow{display:inline-flex;align-items:center;gap:.4rem;font-weight:600;text-decoration:none;margin-top:.6rem}
+.link-arrow span{transition:transform .2s var(--ease)}
+.link-arrow:hover span{transform:translateY(2px)}
+
+/* tools */
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:1.5rem 4rem;padding:clamp(1.8rem,4vw,2.8rem);border:1px solid var(--line-strong);border-radius:6px;background:linear-gradient(140deg,var(--surface-2),var(--bg) 70%);position:relative;overflow:hidden}
+.tool::before{content:"";position:absolute;inset:0 0 auto;height:2px;background:var(--spectrum);opacity:.8}
+.tool .actions{margin-top:1.4rem}
+.tool .btn{min-height:2.6rem;font-size:.9rem}
+
+/* academic */
+.academic{background:var(--surface)}
+.academic-grid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:3rem 5rem;align-items:start}
+.toc{position:sticky;top:6rem;display:grid;gap:.15rem;padding:0;margin:0;list-style:none;border-left:1px solid var(--line-strong)}
+.toc a{display:block;padding:.45rem 0 .45rem 1.1rem;margin-left:-1px;border-left:1px solid transparent;color:var(--muted);text-decoration:none;font-size:.92rem;transition:color .2s,border-color .2s}
+.toc a:hover,.toc a.is-active{color:var(--paper);border-left-color:var(--aurora)}
+.block+.block{margin-top:clamp(3.5rem,7vw,5.5rem)}
+.block>h3{margin-bottom:1.6rem}
+.timeline{border-top:1px solid var(--line)}
+.t-item{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:.4rem 2.5rem;padding:1.6rem 0;border-bottom:1px solid var(--line)}
+.t-item>.label{padding-top:.3rem}
+.t-title{font:500 1.15rem/1.4 var(--sans);margin-bottom:.2rem}
+.t-meta{color:var(--muted);font-size:.93rem;margin-bottom:.7rem}
+.t-desc{color:#cfd2c8;font-size:.98rem;max-width:66ch}
+.t-desc strong{color:var(--paper);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0 0;padding:0;list-style:none}
+.tags li{padding:.25rem .7rem;border:1px solid var(--line-strong);border-radius:999px;font:400 .76rem/1.5 var(--mono);color:var(--muted)}
+.pub{padding:1.6rem 1.8rem;border-left:2px solid var(--aurora);background:rgb(166 236 132 / .045);border-radius:0 6px 6px 0}
+.pub .label{display:block;margin-bottom:.7rem}
+.pub p{font-family:var(--serif);font-size:1.2rem;line-height:1.5;font-variation-settings:"opsz" 30}
+.pub p.muted{font:400 .93rem/1.6 var(--sans);margin:0}
+.skills{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.4rem;padding:0;list-style:none}
+.skills li{padding:.4rem .9rem;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);font-size:.9rem}
+
+/* gallery */
+.gallery{columns:3 300px;column-gap:.8rem;margin:0;padding:0;list-style:none}
+.gallery li{break-inside:avoid;margin-bottom:.8rem}
+.shot{display:block;width:100%;padding:0;border:0;background:var(--surface);cursor:zoom-in;overflow:hidden;border-radius:3px;position:relative;color:inherit}
+.shot img{width:100%;height:auto;transition:transform .7s var(--ease),filter .4s}
+.shot:hover img{transform:scale(1.035);filter:brightness(1.08)}
+.shot .cap{position:absolute;left:0;right:0;bottom:0;padding:2rem .9rem .75rem;text-align:left;background:linear-gradient(0deg,rgb(0 0 0 / .65),transparent);font:400 .7rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--paper);opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s var(--ease)}
+.shot:hover .cap,.shot:focus-visible .cap{opacity:1;transform:none}
+
+/* lightbox */
+.lightbox{width:100vw;height:100svh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgb(6 9 8 / .96);color:var(--paper)}
+.lightbox::backdrop{background:transparent}
+.lb-stage{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:center;padding:4.5rem 4.5rem 1.5rem}
+.lb-stage img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:2px}
+.lb-cap{display:flex;gap:1.5rem;justify-content:center;font:400 .74rem/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:1rem}
+.lb-btn{position:absolute;display:grid;place-items:center;width:3rem;height:3rem;border-radius:999px;border:1px solid rgb(236 235 227 / .25);background:rgb(11 15 13 / .6);color:var(--paper);font-size:1.25rem;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.lb-btn:hover{background:var(--paper);color:var(--bg);border-color:var(--paper)}
+.lb-close{top:1rem;right:1rem}.lb-prev{left:1rem;top:50%;translate:0 -50%}.lb-next{right:1rem;top:50%;translate:0 -50%}
+
+/* contact */
+.contact h2{max-width:16ch;margin:1.2rem 0 1.4rem}
+.contact-mail{display:inline-block;margin-top:1rem;font:300 clamp(1.1rem,5.4vw,3.2rem)/1.15 var(--serif);color:var(--paper);text-decoration:underline;text-decoration-color:var(--aurora);text-decoration-thickness:1px;text-underline-offset:.2em;overflow-wrap:anywhere}
+.contact-mail:hover{color:var(--aurora)}
+.contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem 3rem;margin-top:clamp(3rem,7vw,5rem);padding-top:1.6rem;border-top:1px solid var(--line)}
+.contact-grid .label{display:block;margin-bottom:.4rem}
+.contact-grid a{overflow-wrap:anywhere}
+footer{padding:0 0 2.5rem;color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:2rem}
+
+/* reveal (only when JS is on and motion is allowed) */
+@media (prefers-reduced-motion:no-preference){
+  .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+  .js .reveal.is-in{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
+/* responsive */
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .nav-links{display:none}
+  .js .is-open .nav-links{display:grid;position:absolute;top:4rem;left:0;right:0;padding:.75rem 1.25rem 1.5rem;background:rgb(11 15 13 / .97);border-bottom:1px solid var(--line)}
+  .js .is-open .nav-links a{padding:.9rem .25rem;border-radius:0;border-bottom:1px solid var(--line);font-size:1.05rem}
+  html:not(.js) .nav-toggle{display:none}
+  .section-head,.entry,.field-grid,.tool,.academic-grid{grid-template-columns:minmax(0,1fr)}
+  .toc{display:none}
+  .field-figure img{aspect-ratio:4/3}
+}
+@media (max-width:640px){
+  :root{--wrap:calc(100% - 2.5rem)}
+  body{font-size:1rem}
+  .hero-inner{padding:7rem 0 3rem}
+  .coords{margin-top:3rem}
+  .t-item{grid-template-columns:minmax(0,1fr)}
+  .contact-grid{grid-template-columns:minmax(0,1fr)}
+  .gallery{columns:2 140px;column-gap:.5rem}.gallery li{margin-bottom:.5rem}
+  .lb-stage{padding:4rem .5rem 5rem}
+  .lb-prev,.lb-next{top:auto;bottom:1rem;translate:none}
+  .shot .cap{display:none}
+}
 </style>
 </head>
 <body>
-<nav aria-label="Main navigation">
-  <a href="#about">Giuseppe Muscari Tomajoli</a>
-  <div class="nav-links"><a href="#research">Research</a><a href="#svalbard">Fieldwork</a><a href="#app">Tools</a><a href="#academic">Academic profile</a><a href="#contact">Contact</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="wrap">
+    <a class="brand" href="#about">Giuseppe Muscari Tomajoli</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#research">Research</a></li>
+      <li><a href="#svalbard">Fieldwork</a></li>
+      <li><a href="#app">Tools</a></li>
+      <li><a href="#academic">Academic profile</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
 </nav>
-<header id="about">
-  <div class="hero-inner">
-    <div><p class="eyebrow">PhD in Biology · University of Naples Federico II</p>
-    <h1>Giuseppe Muscari Tomajoli</h1>
-    <p>I study how plants respond to changes in light and gravity. My work brings together plant photophysiology, astrobiology and field experience in the Arctic.</p>
-    <a href="#research">Explore my research ↓</a><p class="photo-credit">Svalbard · Field photographs, 2025</p></div>
-    <img class="hero-photo" src="assets/gallery/SvalAurora1.webp" alt="">
+
+<header class="hero" id="about">
+  <img src="assets/img/aurora-ridge-1600.webp"
+       srcset="assets/img/aurora-ridge-800.webp 800w, assets/img/aurora-ridge-1600.webp 1600w, assets/img/aurora-ridge-2400.webp 2400w"
+       sizes="100vw" alt="" fetchpriority="high">
+  <div class="wrap hero-inner">
+    <p class="label">PhD in Biology · University of Naples Federico II</p>
+    <h1>Giuseppe Muscari <em>Tomajoli</em></h1>
+    <p class="lead">I study how plants respond to changes in light and gravity. My work brings together plant photophysiology, astrobiology and field experience in the Arctic.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#research">Explore my research <span aria-hidden="true">↓</span></a>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
+    </div>
+    <div class="coords">
+      <span aria-hidden="true">78.22° N · 15.65° E</span>
+      <span>Svalbard · Field photographs, 2025</span>
+    </div>
   </div>
 </header>
-<main>
-<section id="research" class="mid-page">
-  <h2>Research</h2>
-  <div class="cards">
-    <article class="card"><p class="eyebrow">Doctoral research</p><h3>Green Lung</h3><p>I am designing a controlled-light experiment to compare C3 and CAM plants. I mapped the LED spectra and measured photosynthetic photon flux density at the plant support surface as part of the experimental setup.</p></article>
-    <article class="card" id="thesis"><p class="eyebrow">Master’s thesis</p><h3>Plants under altered gravity</h3><p>My thesis investigates how light and gravity shape plant responses, with a focus on gravitropism, phototropism and Photosystem II. The approach combines biochemical measurements, imaging and chlorophyll fluorescence.</p><p>Supervisor · <a href="https://tinyurl.com/ms4nby65?supervisor=arena">Prof. Carmen Arena</a></p></article>
+
+<main id="main">
+
+<section id="research">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="label num">01 — Research</span><h2>Plants, <em>light</em> &amp; gravity</h2></div>
+      <div aria-hidden="true">
+        <div class="spectrum"></div>
+        <div class="spectrum-scale"><span>400 nm</span><span>PAR</span><span>700 nm</span></div>
+      </div>
+    </div>
+    <div class="entries">
+      <article class="entry reveal">
+        <div><p class="label">Doctoral research</p><h3>Green Lung</h3></div>
+        <div class="entry-body"><p>I am designing a controlled-light experiment to compare C3 and CAM plants. I mapped the LED spectra and measured photosynthetic photon flux density at the plant support surface as part of the experimental setup.</p></div>
+      </article>
+      <article class="entry reveal" id="thesis">
+        <div><p class="label">Master’s thesis</p><h3>Plants under altered gravity</h3></div>
+        <div class="entry-body">
+          <p>My thesis investigates how light and gravity shape plant responses, with a focus on gravitropism, phototropism and Photosystem II. The approach combines biochemical measurements, imaging and chlorophyll fluorescence.</p>
+          <p class="entry-meta">Supervisor · <a href="https://tinyurl.com/ms4nby65?supervisor=arena">Prof. Carmen Arena</a></p>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
-<div class="visual-break research-break" aria-hidden="true"></div>
-<section id="svalbard">
-  <p class="eyebrow">Longyearbyen, Norway · 2025</p><h2>Arctic fieldwork</h2>
-  <p>At the University Centre in Svalbard (UNIS), I took the Arctic Marine Molecular Ecology field course. I collected water samples in Arctic fjords and analysed microbial RNA in the lab alongside an international group of students and researchers.</p>
-  <a href="#gallery">View field photographs ↓</a>
+
+<section id="svalbard" class="field">
+  <div class="wrap field-grid">
+    <div class="reveal">
+      <span class="label">02 — Longyearbyen, Norway · 2025</span>
+      <h2>Arctic <em>fieldwork</em></h2>
+      <p>At the University Centre in Svalbard (UNIS), I took the Arctic Marine Molecular Ecology field course. I collected water samples in Arctic fjords and analysed microbial RNA in the lab alongside an international group of students and researchers.</p>
+      <a class="link-arrow" href="#gallery">View field photographs <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="field-figure reveal">
+      <img src="assets/img/cabin-dusk-800.webp" srcset="assets/img/cabin-dusk-800.webp 800w, assets/img/cabin-dusk-1600.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" loading="lazy" width="800" height="533" alt="Wooden cabin under a pink dusk sky in Svalbard">
+      <figcaption>Svalbard · Dusk</figcaption>
+    </figure>
+  </div>
 </section>
-<figure class="visual-break field-break"><img src="assets/gallery/SvalSoccorso.webp" loading="lazy" alt="Field safety training in Svalbard"></figure>
+
+<figure class="band">
+  <img src="assets/img/glacier-ice-1600.webp" srcset="assets/img/glacier-ice-800.webp 800w, assets/img/glacier-ice-1600.webp 1600w" sizes="100vw" loading="lazy" width="1600" height="613" alt="Close-up of a blue glacier front in Svalbard">
+  <figcaption><div class="wrap">Glacier front · Svalbard</div></figcaption>
+</figure>
+
 <section id="app">
-  <h2>Research tools</h2>
-  <div class="cards">
-    <article class="card"><h3>Plant Health Checker</h3><p>A rule-based tool for interpreting plant stress indicators such as chlorophyll fluorescence, pigment content and SPAD readings.</p><div class="card-links"><a href="https://github.com/GiuseppeMT/Plant-Health-Checker">Source code ↗</a> · <a href="https://plant-health-checker-bgbmkdandchrvvjgervxzv.streamlit.app/">Open app ↗</a></div></article>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="label num">03 — Tools</span><h2>Research <em>tools</em></h2></div>
+    </div>
+    <article class="tool reveal">
+      <div><p class="label">Web app · Open source</p><h3>Plant Health Checker</h3></div>
+      <div>
+        <p>A rule-based tool for interpreting plant stress indicators such as chlorophyll fluorescence, pigment content and SPAD readings.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://plant-health-checker-bgbmkdandchrvvjgervxzv.streamlit.app/">Open app <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="https://github.com/GiuseppeMT/Plant-Health-Checker">Source code <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
-<section id="academic" class="mid-page">
-      <h2>Academic Profile</h2>
-      <p class="section-subtitle">Education, research experience and scientific output.</p>
 
-      <h3>Education & Training</h3>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-label">2026 – present · PhD</div>
-          <div class="timeline-title">Biology</div>
-          <div class="timeline-meta">University of Naples Federico II, Italy</div>
-          <div class="timeline-desc">Awarded a doctoral scholarship.</div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-label">September 2026 · MSc</div>
-          <div class="timeline-title">Biology of Extreme Environments (Astrobiology Curriculum)</div>
-          <div class="timeline-meta">University of Naples Federico II, Italy</div>
-          <div class="timeline-desc">
-            Research focus on the interplay between <strong>gravitropism</strong> and <strong>phototropism</strong>
-            in higher plants, with a biochemical analysis of <strong>Photosystem&nbsp;II</strong> under controlled
-            environmental and simulated space-related conditions.
+<section id="academic" class="academic">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="label num">04 — Academic profile</span><h2>Academic <em>Profile</em></h2></div>
+      <p>Education, research experience and scientific output.</p>
+    </div>
+    <div class="academic-grid">
+      <ul class="toc" aria-label="Academic profile sections">
+        <li><a href="#education">Education &amp; Training</a></li>
+        <li><a href="#experience">Research Experience</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#awards">Honours &amp; Awards</a></li>
+        <li><a href="#skills">Core Skills &amp; Languages</a></li>
+      </ul>
+      <div>
+        <div class="block" id="education">
+          <h3>Education &amp; Training</h3>
+          <div class="timeline">
+            <div class="t-item reveal">
+              <div class="label">2026 – present · PhD</div>
+              <div><div class="t-title">Biology</div><div class="t-meta">University of Naples Federico II, Italy</div><div class="t-desc">Awarded a doctoral scholarship.</div></div>
+            </div>
+            <div class="t-item reveal">
+              <div class="label">September 2026 · MSc</div>
+              <div><div class="t-title">Biology of Extreme Environments (Astrobiology Curriculum)</div><div class="t-meta">University of Naples Federico II, Italy</div>
+              <div class="t-desc">Research focus on the interplay between <strong>gravitropism</strong> and <strong>phototropism</strong> in higher plants, with a biochemical analysis of <strong>Photosystem&nbsp;II</strong> under controlled environmental and simulated space-related conditions.</div></div>
+            </div>
+            <div class="t-item reveal">
+              <div class="label">2025 · Field Course</div>
+              <div><div class="t-title">Arctic Marine Molecular Ecology</div><div class="t-meta">UNIS – University Centre in Svalbard, Longyearbyen (Norway)</div>
+              <div class="t-desc">Training in molecular and ecological approaches to Arctic marine microorganisms, covering biodiversity, DNA/RNA-based identification, microbial community analysis and environmental data integration in polar regions.</div></div>
+            </div>
+            <div class="t-item reveal">
+              <div class="label">2020 – 2024 · BSc</div>
+              <div><div class="t-title">Biological Sciences (110/110)</div><div class="t-meta">University Parthenope of Naples, Italy</div>
+              <div class="t-desc">Bachelor thesis titled <em>Effects of Simulated Space Conditions on the Metabolism of Extremophilic Microorganisms</em>, combining controlled-environment experiments, spectrophotometry and fluorescence microscopy.</div></div>
+            </div>
           </div>
         </div>
 
-        <div class="timeline-item">
-          <div class="timeline-label">2025 · Field Course</div>
-          <div class="timeline-title">Arctic Marine Molecular Ecology</div>
-          <div class="timeline-meta">UNIS – University Centre in Svalbard, Longyearbyen (Norway)</div>
-          <div class="timeline-desc">
-            Training in molecular and ecological approaches to Arctic marine microorganisms, covering
-            biodiversity, DNA/RNA-based identification, microbial community analysis and environmental
-            data integration in polar regions.
+        <div class="block" id="experience">
+          <h3>Research Experience</h3>
+          <div class="timeline">
+            <div class="t-item reveal">
+              <div class="label">MSc thesis · Research plan</div>
+              <div><div class="t-title">ESA–ESTEC (European Space Research and Technology Centre)</div><div class="t-meta">Noordwijk, Netherlands</div>
+              <div class="t-desc">Thesis research at the Life and Physical Sciences and Life Support Laboratory, coordinated by Dr. Jack van Loon. The project investigates the interaction between <strong>gravity</strong> and <strong>light</strong> in higher plants, focusing on plant photophysiology and Photosystem II activity under simulated space conditions.</div>
+              <ul class="tags"><li>Plant photophysiology</li><li>Altered gravity</li><li>Space biology</li></ul></div>
+            </div>
+            <div class="t-item reveal">
+              <div class="label">2023 – 2024</div>
+              <div><div class="t-title">Research Intern – National Research Council (CNR)</div><div class="t-meta">Pozzuoli, Italy</div>
+              <div class="t-desc">Work in microbiology and molecular biology, including PCR techniques, safe handling of biological samples and analysis of clinical material for microbiological and molecular diagnostics.</div>
+              <ul class="tags"><li>PCR</li><li>Clinical microbiology</li><li>Molecular diagnostics</li></ul></div>
+            </div>
+            <div class="t-item reveal">
+              <div class="label">2022 – 2023</div>
+              <div><div class="t-title">Research Trainee – San Paolo Hospital</div><div class="t-meta">Naples, Italy</div>
+              <div class="t-desc">One-year research project on extremophiles, designing and executing experiments under simulated space conditions to study metabolic adaptations and stress responses.</div>
+              <ul class="tags"><li>Extremophiles</li><li>Space analogs</li></ul></div>
+            </div>
+            <div class="t-item reveal">
+              <div class="label">2024</div>
+              <div><div class="t-title">INAF – Italian National Institute for Astrophysics</div><div class="t-meta">Naples, Italy</div>
+              <div class="t-desc">Commissioner for the XXII Italian Astronomy Championships, supervising the interregional round and collaborating with researchers and university staff.</div></div>
+            </div>
           </div>
         </div>
 
-        <div class="timeline-item">
-          <div class="timeline-label">2020 – 2024 · BSc</div>
-          <div class="timeline-title">Biological Sciences (110/110)</div>
-          <div class="timeline-meta">University Parthenope of Naples, Italy</div>
-          <div class="timeline-desc">
-            Bachelor thesis titled <em>Effects of Simulated Space Conditions on the Metabolism of Extremophilic
-            Microorganisms</em>, combining controlled-environment experiments, spectrophotometry and
-            fluorescence microscopy.
+        <div class="block" id="publications">
+          <h3>Publications</h3>
+          <div class="pub reveal">
+            <span class="label">In press · 2026 · Book chapter</span>
+            <p><em>Growth inhibition and altered phenology in woody species exposed to urban air pollution</em>. Book chapter in <em>Morpho-anatomical and physiological responses of woody species to urban air pollution</em>, Elsevier.</p>
+            <p class="muted">Author of sections 2.1 (Growth inhibition), 2.2.1 (Altered plant shape), 2.2.2 (Altered reproduction capacity) and 2.2.3 (Suspended flowering and fruiting).</p>
           </div>
+        </div>
+
+        <div class="block" id="awards">
+          <h3>Honours &amp; Awards</h3>
+          <div class="timeline">
+            <div class="t-item reveal">
+              <div class="label">2025 · Winner</div>
+              <div><div class="t-title">BIP "Power of Nature"</div><div class="t-meta">InHolland University of Applied Sciences</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="block" id="skills">
+          <h3>Core Skills &amp; Languages</h3>
+          <ul class="skills reveal">
+            <li>Biology</li><li>Laboratory techniques</li><li>Molecular and spectroscopic analysis</li><li>Environmental simulation systems</li><li>Plant physiology</li><li>Fieldwork in extreme and polar environments</li><li>Imaging and data analysis</li>
+          </ul>
+          <p class="muted">Languages — Italian (native), English (C1), Spanish (B1).</p>
         </div>
       </div>
+    </div>
+  </div>
+</section>
 
-      <h3>Research Experience</h3>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-label">MSc thesis · Research plan</div>
-          <div class="timeline-title">ESA–ESTEC (European Space Research and Technology Centre)</div>
-          <div class="timeline-meta">Noordwijk, Netherlands</div>
-          <div class="timeline-desc">
-            Thesis research at the Life and Physical Sciences and Life Support Laboratory, coordinated by
-            Dr. Jack van Loon. The project investigates the interaction between <strong>gravity</strong> and
-            <strong>light</strong> in higher plants, focusing on plant photophysiology and Photosystem II activity
-            under simulated space conditions.
-          </div>
-          <div class="tag-row">
-            <span class="tag">Plant photophysiology</span>
-            <span class="tag">Altered gravity</span>
-            <span class="tag">Space biology</span>
-          </div>
-        </div>
+<section id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="label num">05 — Gallery</span><h2>Photo <em>Gallery</em></h2></div>
+      <p>Photographs from Svalbard.</p>
+    </div>
+    <ul class="gallery">
+      <li><button class="shot" type="button" data-full="assets/img/aurora-town-1600.webp"><img src="assets/img/aurora-town-800.webp" loading="lazy" width="800" height="533" alt="Green aurora over the mountains and the lights of Longyearbyen"><span class="cap">Aurora over Longyearbyen</span></button></li>
+      <li><button class="shot" type="button" data-full="assets/img/research-vessel-1600.webp"><img src="assets/img/research-vessel-800.webp" loading="lazy" width="533" height="800" alt="Illuminated deck of a ship at night"><span class="cap">On deck, at night</span></button></li>
+      <li><button class="shot" type="button" data-full="assets/img/svalbard-bw-2-1600.webp"><img src="assets/img/svalbard-bw-2-800.webp" loading="lazy" width="800" height="440" alt="Black-and-white view of snow-covered mountains across a frozen valley"><span class="cap">Snow and light</span></button></li>
+      <li><button class="shot" type="button" data-full="assets/img/cabin-dusk-1600.webp"><img src="assets/img/cabin-dusk-800.webp" loading="lazy" width="800" height="533" alt="Wooden cabin under a pink dusk sky in Svalbard"><span class="cap">Cabin at dusk</span></button></li>
+      <li><button class="shot" type="button" data-full="assets/img/aurora-ridge-2400.webp"><img src="assets/img/aurora-ridge-800.webp" loading="lazy" width="800" height="533" alt="A person watching the aurora from a snowy ridge"><span class="cap">Watching the aurora</span></button></li>
+      <li><button class="shot" type="button" data-full="assets/img/glacier-ice-1600.webp"><img src="assets/img/glacier-ice-800.webp" loading="lazy" width="800" height="307" alt="Close-up of a blue glacier front"><span class="cap">Glacier front</span></button></li>
+      <li><button class="shot" type="button" data-full="assets/img/svalbard-bw-1-1600.webp"><img src="assets/img/svalbard-bw-1-800.webp" loading="lazy" width="800" height="533" alt="Black-and-white view of Longyearbyen with steam rising below the mountains"><span class="cap">Longyearbyen</span></button></li>
+      <li><button class="shot" type="button" data-full="assets/img/rescue-training-1600.webp"><img src="assets/img/rescue-training-800.webp" loading="lazy" width="800" height="630" alt="Rope rescue training above a valley in Svalbard"><span class="cap">Field safety training</span></button></li>
+      <li><button class="shot" type="button" data-full="assets/img/fjord-ship-1600.webp"><img src="assets/img/fjord-ship-800.webp" loading="lazy" width="800" height="536" alt="Black-and-white fjord with a ship below steep mountains"><span class="cap">Fjord crossing</span></button></li>
+      <li><button class="shot" type="button" data-full="assets/img/aurora-fence-1600.webp"><img src="assets/img/aurora-fence-800.webp" loading="lazy" width="800" height="533" alt="Aurora above a snowy hillside and fence at night"><span class="cap">Polar night</span></button></li>
+    </ul>
+  </div>
+</section>
 
-        <div class="timeline-item">
-          <div class="timeline-label">2023 – 2024</div>
-          <div class="timeline-title">Research Intern – National Research Council (CNR)</div>
-          <div class="timeline-meta">Pozzuoli, Italy</div>
-          <div class="timeline-desc">
-            Work in microbiology and molecular biology, including PCR techniques, safe handling of biological
-            samples and analysis of clinical material for microbiological and molecular diagnostics.
-          </div>
-          <div class="tag-row">
-            <span class="tag">PCR</span>
-            <span class="tag">Clinical microbiology</span>
-            <span class="tag">Molecular diagnostics</span>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-label">2022 – 2023</div>
-          <div class="timeline-title">Research Trainee – San Paolo Hospital</div>
-          <div class="timeline-meta">Naples, Italy</div>
-          <div class="timeline-desc">
-            One-year research project on extremophiles, designing and executing experiments under simulated
-            space conditions to study metabolic adaptations and stress responses.
-          </div>
-          <div class="tag-row">
-            <span class="tag">Extremophiles</span>
-            <span class="tag">Space analogs</span>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-label">2024</div>
-          <div class="timeline-title">INAF – Italian National Institute for Astrophysics</div>
-          <div class="timeline-meta">Naples, Italy</div>
-          <div class="timeline-desc">
-            Commissioner for the XXII Italian Astronomy Championships, supervising the interregional round and
-            collaborating with researchers and university staff.
-          </div>
-        </div>
-      </div>
-
-      <h3>Publications</h3>
-      <p>
-        <strong>(In press, 2026)</strong> <em>Growth inhibition and altered phenology in woody species exposed to
-        urban air pollution</em>. Book chapter in <em>Morpho-anatomical and physiological responses of woody
-        species to urban air pollution</em>, Elsevier.
-      </p>
-      <p class="muted">
-        Author of sections 2.1 (Growth inhibition), 2.2.1 (Altered plant shape), 2.2.2 (Altered reproduction
-        capacity) and 2.2.3 (Suspended flowering and fruiting).
-      </p>
-
-      <h3>Honours & Awards</h3>
-      <p><strong>2025 – Winner, BIP "Power of Nature"</strong>, InHolland University of Applied Sciences.</p>
-
-      <h3>Core Skills & Languages</h3>
-      <p>
-        Biology · Laboratory techniques · Molecular and spectroscopic analysis · Environmental simulation systems ·
-        Plant physiology · Fieldwork in extreme and polar environments · Imaging and data analysis
-      </p>
-      <p class="muted">
-        Languages — Italian (native), English (C1), Spanish (B1).
-      </p>
-    </section>
-<section id="gallery" >
-      <h2>Photo Gallery</h2>
-      <p class="section-subtitle">Photographs from Svalbard.</p>
-
-      <div class="gallery-grid">
-        <div class="gallery-item">
-          <a href="assets/gallery/SvalBN1.webp"><img loading="lazy" src="assets/gallery/SvalBN1.webp" alt="Svalbard photo 1" /></a>
-        </div>
-
-        <div class="gallery-item">
-          <a href="assets/gallery/SvalBN2.webp"><img loading="lazy" src="assets/gallery/SvalBN2.webp" alt="Svalbard photo 2" /></a>
-        </div>
-
-        <div class="gallery-item">
-          <a href="assets/gallery/SvalAurora1.webp"><img loading="lazy" src="assets/gallery/SvalAurora1.webp" alt="Aurora in Svalbard" /></a>
-        </div>
-
-        <div class="gallery-item">
-          <a href="assets/gallery/SvalSoccorso.webp"><img loading="lazy" src="assets/gallery/SvalSoccorso.webp" alt="Rescue training in Svalbard" /></a>
-        </div>
-      </div>
-    </section>
-<section id="contact" >
-      <h2>Contact</h2>
-      <p class="section-subtitle">Feel free to reach out for collaborations, projects or ideas.</p>
-
-      <div class="contact-grid">
-        <div class="contact-card">
-          <div class="contact-label">Email</div>
-          <div class="contact-value">
-            <a href="mailto:giuseppemuscari.gm@gmail.com">giuseppemuscari.gm@gmail.com</a>
-          </div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-label">LinkedIn</div>
-          <div class="contact-value">
-            <a href="https://www.linkedin.com/in/giuseppemuscaritomajoli/" target="_blank" rel="noopener noreferrer">
-              linkedin.com/in/giuseppemuscaritomajoli
-            </a>
-          </div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-label">Location</div>
-          <div class="contact-value">Naples, Italy</div>
-        </div>
-      </div>
-    </section>
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="label">06 — Contact</span>
+      <h2>Let’s <em>talk</em></h2>
+      <p class="muted">Feel free to reach out for collaborations, projects or ideas.</p>
+      <a class="contact-mail" href="mailto:giuseppemuscari.gm@gmail.com">giuseppemuscari.gm@gmail.com</a>
+    </div>
+    <div class="contact-grid reveal">
+      <div><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/giuseppemuscaritomajoli/" target="_blank" rel="noopener noreferrer">linkedin.com/in/giuseppemuscaritomajoli</a></div>
+      <div><span class="label">Location</span>Naples, Italy</div>
+    </div>
+  </div>
+</section>
 </main>
-<footer>Giuseppe Muscari Tomajoli · <a href="#about">Back to top ↑</a></footer>
+
+<footer>
+  <div class="spectrum" aria-hidden="true"></div>
+  <div class="wrap"><span>Giuseppe Muscari Tomajoli</span><a href="#about">Back to top ↑</a></div>
+</footer>
+
+<dialog class="lightbox" aria-label="Photo viewer">
+  <div class="lb-stage">
+    <img alt="">
+    <div class="lb-cap"><span class="lb-text"></span><span class="lb-count"></span></div>
+  </div>
+  <button class="lb-btn lb-close" type="button" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous photo">←</button>
+  <button class="lb-btn lb-next" type="button" aria-label="Next photo">→</button>
+</dialog>
+
+<script>
+document.documentElement.classList.add('js');
+
+// Solid navigation bar once the hero is (almost) scrolled past
+const nav = document.querySelector('.site-nav');
+const heroEl = document.querySelector('.hero');
+const navToggle = document.querySelector('.nav-toggle');
+function updateNav() {
+  nav.classList.toggle('is-solid', window.scrollY > heroEl.offsetHeight - 160 || nav.classList.contains('is-open'));
+}
+addEventListener('scroll', updateNav, { passive: true });
+updateNav();
+
+// Mobile menu
+function setMenu(open) {
+  nav.classList.toggle('is-open', open);
+  navToggle.setAttribute('aria-expanded', String(open));
+  navToggle.textContent = open ? 'Close' : 'Menu';
+  updateNav();
+}
+navToggle.addEventListener('click', () => setMenu(!nav.classList.contains('is-open')));
+document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('is-open')) { setMenu(false); navToggle.focus(); } });
+
+// Reveal content as it enters the viewport
+const revealer = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('is-in'); revealer.unobserve(e.target); }
+}), { rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('.reveal').forEach(el => revealer.observe(el));
+
+// Highlight the link of the section currently in view
+function spy(links) {
+  const byTarget = new Map();
+  links.forEach(l => { const t = document.querySelector(l.getAttribute('href')); if (t) byTarget.set(t, l); });
+  const obs = new IntersectionObserver(entries => entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    links.forEach(l => { l.classList.remove('is-active'); l.removeAttribute('aria-current'); });
+    const l = byTarget.get(e.target); l.classList.add('is-active'); l.setAttribute('aria-current', 'location');
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  byTarget.forEach((_, t) => obs.observe(t));
+}
+spy([...document.querySelectorAll('.nav-links a')]);
+spy([...document.querySelectorAll('.toc a')]);
+
+// Photo viewer
+const dlg = document.querySelector('.lightbox');
+const shots = [...document.querySelectorAll('.shot')];
+const big = dlg.querySelector('img'), capText = dlg.querySelector('.lb-text'), capCount = dlg.querySelector('.lb-count');
+let current = 0;
+function show(n) {
+  current = (n + shots.length) % shots.length;
+  const s = shots[current];
+  big.src = s.dataset.full;
+  big.alt = s.querySelector('img').alt;
+  capText.textContent = s.querySelector('.cap').textContent;
+  capCount.textContent = (current + 1) + ' / ' + shots.length;
+}
+let opener = null;
+shots.forEach((s, n) => s.addEventListener('click', () => { opener = s; show(n); dlg.showModal(); }));
+dlg.addEventListener('close', () => { if (opener) opener.focus(); });
+dlg.querySelector('.lb-close').addEventListener('click', () => dlg.close());
+dlg.querySelector('.lb-prev').addEventListener('click', () => show(current - 1));
+dlg.querySelector('.lb-next').addEventListener('click', () => show(current + 1));
+dlg.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') show(current - 1);
+  if (e.key === 'ArrowRight') show(current + 1);
+});
+dlg.addEventListener('click', e => { if (e.target === dlg || e.target.classList.contains('lb-stage')) dlg.close(); });
+</script>
 </body>
 </html>
